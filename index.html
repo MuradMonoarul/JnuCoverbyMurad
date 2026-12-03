@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover Page Generator by Murad</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@400;500&family=Sora:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&family=Archivo+Black&family=Playfair+Display:wght@500;700&family=Cinzel:wght@500;700&family=Lora:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <header class="hdr">
+    <img id="brandLogo" class="logo-c" alt="University logo">
+    <div class="ttl"><h1 id="brandName"></h1><p id="brandTag">Assignment Cover Page Generator by Murad <br> This site is developed by <b>Monoarul Murad</b> <br> Powered by <b> Murad United Studio </b> </p></div>
+    <button class="btn light sm" id="navHome" type="button" hidden>Edit details</button>
+
+    <!-- HEADER RIGHT PROFILE START -->
+    <div class="hdr-profile" aria-label="Developer profile">
+      <div class="hdr-p-glow">
+        <img src="Murad.jpg" alt="Monoarul I. Murad" class="hdr-p-img">
+      </div>
+      <div class="hdr-p-info">
+        <div class="hdr-p-name">Monoarul I. Murad</div>
+        <div class="hdr-p-role">Founder &amp; CEO, Murad United Studio</div>
+        <div class="hdr-p-links">
+          <a href="https://web.facebook.com/monoarulislammurad/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.7v3.2h2.7V22h3.1z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/murad.mp4/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@MuradMonoarul" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/muradsociology/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94zM20.44 13.02c0-2.75-1.47-4.03-3.43-4.03-1.58 0-2.29.87-2.68 1.48V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.9.27-.66.87-1.35 1.89-1.35 1.33 0 1.86 1.02 1.86 2.51V19.5h3.38v-6.48z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <!-- HEADER RIGHT PROFILE END -->
+  </header>
+
+  <main class="content">
+  <section id="home">
+    <p class="intro">Fill in your details, then choose a design and download a print-ready A4 cover page. Fields marked * are required.</p>
+    <form id="form" novalidate>
+
+      <div class="box">
+        <h2>Assignment</h2>
+        <div class="row">
+          <div class="f"><label for="f-type" class="req">Document type</label>
+            <select id="f-type"><option>Assignment</option><option>Lab Report</option><option>Project Report</option><option>Case Study</option><option>Term Paper</option><option>Presentation</option><option>Thesis</option></select></div>
+          <div class="f"><label for="f-date" class="req">Submission date</label><input type="date" id="f-date"></div>
+          <div class="f full"><label for="f-title" class="req">Title / topic</label><input type="text" id="f-title" placeholder="e.g. Impact of Climate Change on Coastal Agriculture"></div>
+          <div class="f"><label for="f-ctitle" class="req">Course title</label><input type="text" id="f-ctitle" placeholder="e.g. Introduction to Sociology"></div>
+          <div class="f"><label for="f-ccode" class="req">Course code</label><input type="text" id="f-ccode" placeholder="e.g. SOC-1201"></div>
+          <div class="f"><label for="f-term">Semester / term</label><input type="text" id="f-term" placeholder="e.g. Spring 2026"></div>
+          <div class="f"><label for="f-faculty">Faculty / school</label><input type="text" id="f-faculty" placeholder="e.g. Faculty of Social Science"></div>
+          <div class="f full"><label for="f-dept" class="req">Department</label><input type="text" id="f-dept" placeholder="e.g. Department of Sociology"></div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Submitted to</h2>
+        <div class="row">
+          <div class="f"><label for="f-toName" class="req">Teacher's name</label><input type="text" id="f-toName" placeholder="e.g. Dr. Murad"></div>
+          <div class="f"><label for="f-toDesig">Designation</label><input type="text" id="f-toDesig" placeholder="e.g. Associate Professor"></div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Submitted by</h2>
+        <div class="row">
+          <div class="f"><label for="f-byName" class="req">Student name</label><input type="text" id="f-byName" placeholder="Your full name"></div>
+          <div class="f"><label for="f-byId" class="req">Student ID</label><input type="text" id="f-byId" placeholder="e.g. B250404064"></div>
+          <div class="f"><label for="f-batch">Batch / session</label><input type="text" id="f-batch" placeholder="e.g. 21st Batch"></div>
+          <div class="f"><label for="f-section">Section</label><input type="text" id="f-section" placeholder="e.g. A"></div>
+        </div>
+        <label class="chk"><input type="checkbox" id="f-group"> This is a group submission</label>
+        <div id="groupBox" hidden>
+          <div class="members" id="members"></div>
+          <button class="btn sm" type="button" id="addMember" style="margin-top:10px">+ Add member</button>
+          <p class="hint" style="margin-top:8px">You are listed first. Add the other members here.</p>
+        </div>
+      </div>
+
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn primary block" type="submit">Generate cover page</button>
+      <div class="links">
+        <button class="link" type="button" id="example">Fill with example</button>
+        <button class="link" type="button" id="clear">Clear form</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="cover" hidden>
+    <div class="cvhead">
+      <h2>Choose a design</h2>
+      <button class="btn" type="button" id="backBtn">Edit details</button>
+    </div>
+    <div class="studio">
+      <div class="picker" id="picker" role="group" aria-label="Cover designs"></div>
+      <div>
+        <div class="stage"><div class="stagebox" id="stage"></div></div>
+        <div class="dl">
+          <button class="btn primary" type="button" id="dlPdf">Download PDF</button>
+          <button class="btn" type="button" id="dlPng">Download PNG</button>
+        </div>
+        <div class="note" id="note" role="status"></div>
+      </div>
+    </div>
+  </section>
+  </main>
+</div>
+<div id="offscreen" style="position:fixed;left:-10000px;top:0;width:794px;height:1123px;pointer-events:none" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
